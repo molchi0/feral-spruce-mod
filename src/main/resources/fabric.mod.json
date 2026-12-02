@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "id": "feralspruce",
+  "version": "${version}",
+  "name": "Feral Spruce Boss",
+  "description": "Добавляет новогоднего босса — Одичавшую ёлку и проклятые новогодние игрушки.",
+  "authors": [
+    "ModDeveloper"
+  ],
+  "contact": {},
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.example.feralspruce.FeralSpruceMod"
+    ],
+    "client": [
+      "com.example.feralspruce.FeralSpruceClient"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.19.0",
+    "minecraft": ">=26.2",
+    "fabric-api": "*"
+  }
+}
